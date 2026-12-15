@@ -1,3 +1,7 @@
+/* AI Usage Disclosure:
+ * OpenAI Codex generated the initial Sales Activity and simulated POS controls.
+ * The navigation function includes an AI-assisted reporting revision.
+ */
 "use strict";
 
 const salesRows = document.querySelector("#sales-rows");

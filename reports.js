@@ -1,3 +1,6 @@
+/* AI Usage Disclosure:
+ * OpenAI Codex generated the report filtering and rendering implementation.
+ */
 "use strict";
 
 const reportPeriod = document.querySelector("#report-period");

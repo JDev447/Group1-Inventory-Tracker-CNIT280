@@ -1,3 +1,6 @@
+/* AI Usage Disclosure:
+ * OpenAI Codex assisted with automated prototype and sales report checks.
+ */
 "use strict";
 
 // Node exposes project scripts in one VM global, as the static HTML page does.

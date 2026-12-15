@@ -1,3 +1,6 @@
+/* AI Usage Disclosure:
+ * OpenAI Codex generated the report date-range and totals logic.
+ */
 "use strict";
 
 // Turn a timestamp into a local calendar date; report boundaries are not UTC.

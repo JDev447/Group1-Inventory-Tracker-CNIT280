@@ -1,3 +1,7 @@
+/* AI Usage Disclosure:
+ * Initial prototype styles were generated using OpenAI Codex and revised with
+ * AI assistance as the interface changed.
+ */
 :root {
   color-scheme: light;
   font-family: system-ui, sans-serif;
@@ -110,6 +114,7 @@ footer { margin-top: 18px; }
 #sales-rows td:first-child { font-family: monospace; overflow-wrap: anywhere; min-width: 150px; max-width: 210px; }
 #sales-status:not(:empty) { padding: 10px 12px; margin-bottom: 14px; border-radius: 6px; color: #185a40; background: #e5f5ed; }
 
+/* AI Usage Disclosure: OpenAI Codex generated the Sales Reports styles below. */
 .report-filters { display: flex; align-items: end; gap: 12px; flex-wrap: wrap; padding: 16px; }
 #report-custom-dates { display: flex; gap: 12px; flex-wrap: wrap; }
 #report-error:not(:empty) { margin-top: 14px; }

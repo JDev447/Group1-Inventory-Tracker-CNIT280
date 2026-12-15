@@ -1,3 +1,6 @@
+/* AI Usage Disclosure:
+ * OpenAI Codex generated the initial browser-storage and data-validation implementation.
+ */
 "use strict";
 
 const storageKey = "cnit280-clothing-store";

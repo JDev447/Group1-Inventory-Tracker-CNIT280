@@ -1,3 +1,6 @@
+/* AI Usage Disclosure:
+ * OpenAI Codex generated the initial simulated POS transaction implementation.
+ */
 "use strict";
 
 // Generates a transaction only. Stock checks and saving belong to processSale().

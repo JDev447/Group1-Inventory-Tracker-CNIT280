@@ -1,3 +1,6 @@
+/* AI Usage Disclosure:
+ * OpenAI Codex generated the initial transaction validation and stock update logic.
+ */
 "use strict";
 
 // Receives completed transaction data. It has no dependency on page elements.

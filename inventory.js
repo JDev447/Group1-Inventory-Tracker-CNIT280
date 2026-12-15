@@ -1,3 +1,7 @@
+/* AI Usage Disclosure:
+ * OpenAI Codex generated the initial inventory implementation, including filtering
+ * and CRUD workflows, and assisted with subsequent revisions.
+ */
 "use strict";
 
 const currency = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
