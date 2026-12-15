@@ -9,6 +9,8 @@
   <script src="./sales-processing.js" defer></script>
   <script src="./pos-simulator.js" defer></script>
   <script src="./inventory.js" defer></script>
+  <script src="./reporting.js" defer></script>
+  <script src="./reports.js" defer></script>
   <script src="./sales.js" defer></script>
 </head>
 <body>
@@ -17,7 +19,7 @@
     <nav aria-label="Main navigation">
       <a href="#inventory" aria-current="page">Inventory</a>
       <a href="#sales">Sales</a>
-      <span>Reports <small>Upcoming</small></span>
+      <a href="#reports">Reports</a>
     </nav>
   </aside>
 
@@ -96,6 +98,47 @@
           <tbody id="sales-rows"></tbody>
         </table>
       </div>
+    </section>
+  </main>
+
+  <main id="reports" hidden>
+    <header class="page-header">
+      <div><h1 tabindex="-1">Sales Reports</h1><p>Review revenue, units sold, and transactions for the selected period.</p></div>
+    </header>
+    <p class="prototype-note">Reports include recorded demo transactions from this browser. Date ranges use your local time.</p>
+    <section class="panel" aria-label="Report date filters">
+      <div class="report-filters">
+        <label>Period
+          <select id="report-period">
+            <option value="all">All time</option>
+            <option value="day">Daily · Today</option>
+            <option value="week">Weekly · This week</option>
+            <option value="month">Monthly · This month</option>
+            <option value="custom">Custom dates</option>
+          </select>
+        </label>
+        <div id="report-custom-dates" hidden>
+          <label>Start date <input id="report-from" type="date"></label>
+          <label>End date <input id="report-to" type="date"></label>
+        </div>
+      </div>
+    </section>
+    <p id="report-error" class="error" role="alert"></p>
+    <section id="report-output" aria-label="Report results">
+      <dl class="report-metrics" aria-label="Sales totals" aria-live="polite">
+        <div class="panel"><dt>Total revenue</dt><dd id="report-revenue">$0.00</dd></div>
+        <div class="panel"><dt>Items sold</dt><dd id="report-units">0</dd></div>
+        <div class="panel"><dt>Transactions</dt><dd id="report-count">0</dd></div>
+      </dl>
+      <section class="panel" aria-labelledby="report-transactions-title">
+        <h2 id="report-transactions-title" class="report-table-title">Transactions in this period</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Report transactions">
+          <table>
+            <thead><tr><th scope="col">Date and time</th><th scope="col">Products</th><th scope="col">Items sold</th><th scope="col">Sale total</th><th scope="col">Source</th><th scope="col">Action</th></tr></thead>
+            <tbody id="report-rows"></tbody>
+          </table>
+        </div>
+      </section>
     </section>
   </main>
 

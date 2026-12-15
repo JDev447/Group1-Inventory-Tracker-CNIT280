@@ -71,9 +71,12 @@ function simulatePosSale() {
 }
 
 function showPage(focusHeading = false) {
-  const page = location.hash === "#sales" ? "sales" : "inventory";
-  document.querySelector("#inventory").hidden = page !== "inventory";
-  document.querySelector("#sales").hidden = page !== "sales";
+  const route = location.hash.substring(1);
+  const page = ["inventory", "sales", "reports"].includes(route) ? route : "inventory";
+  for (const id of ["inventory", "sales", "reports"]) {
+    document.querySelector("#" + id).hidden = id !== page;
+  }
+  if (page === "reports") renderReports();
   document.querySelectorAll('nav a[href^="#"]').forEach(link => {
     if (link.hash === "#" + page) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
