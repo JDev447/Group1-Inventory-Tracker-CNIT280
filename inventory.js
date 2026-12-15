@@ -208,7 +208,7 @@ function renderInventory() {
       if (variant) visibleCount += 1;
     }
   }
-  if (visibleCount === 0) {
+  if (!rows.firstElementChild) {
     const cell = rows.appendChild(document.createElement("tr")).insertCell();
     cell.colSpan = 8;
     cell.textContent = data.products.length ? "No variants match your search and filters." : "No products in inventory.";
